@@ -7,7 +7,7 @@ Fall 2026.
 |---|---|---|
 | [`Assignment-1/`](Assignment-1/) | Two C programs that communicate through a POSIX message queue | Complete |
 | [`Assignment-2/`](Assignment-2/) | TCP server in C++ for multiple clients, with a Python client | Complete |
-| [`Assignment-3/`](Assignment-3/) | Reserved for Assignment 3 | Not started |
+| [`Assignment-3/`](Assignment-3/) | Graphical calculator in Python with Tkinter | Complete |
 
 ## Assignment 1
 
@@ -57,4 +57,21 @@ Then, in another terminal:
 ```bash
 cd Assignment-2
 python3 client.py
+```
+
+## Assignment 3
+
+| File | Purpose |
+|---|---|
+| `calculator.py` | The calculator window |
+| `calculator_engine.py` | The calculation and input rules |
+| `tests/` | Tests for the rules and the window |
+| `README.md` | How to run and use it, and its limitations |
+| `Assignment_3_Calculator_Report.pdf` | Report |
+
+Quick start on Windows, with Python and Tkinter installed:
+
+```bash
+cd Assignment-3
+python calculator.py
 ```
