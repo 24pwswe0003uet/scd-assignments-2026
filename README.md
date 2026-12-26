@@ -5,8 +5,35 @@ Fall 2026.
 
 | Directory | Contents | Status |
 |---|---|---|
+| [`Assignment-1/`](Assignment-1/) | Two C programs that communicate through a POSIX message queue | Complete |
 | [`Assignment-2/`](Assignment-2/) | TCP server in C++ for multiple clients, with a Python client | Complete |
 | [`Assignment-3/`](Assignment-3/) | Reserved for Assignment 3 | Not started |
+
+## Assignment 1
+
+| File | Purpose |
+|---|---|
+| `sender.c` | Sends typed messages to the queue |
+| `receiver.c` | Creates the queue and prints messages |
+| `Makefile` | Compiles both programs |
+| `README.md` | How it works, how to run it, and its limitations |
+| `Assignment_1_POSIX_Message_Queues_FINAL.pdf` | Final report (also as `.docx`) |
+| `screenshots/` | Screenshots of the programs running |
+
+Quick start on Linux or WSL:
+
+```bash
+cd Assignment-1
+make
+./receiver
+```
+
+Then, in another terminal:
+
+```bash
+cd Assignment-1
+./sender
+```
 
 ## Assignment 2
 
